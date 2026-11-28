@@ -19,15 +19,13 @@ A modern, open-source Windows desktop application that automatically monitors th
 
 ---
 
-## Download & Install (For Students)
+## Download & Install
 
-No Python or technical setup required:
+MGMU Result Monitor Pro is currently available as open-source code.
 
-1. Go to **GitHub → Releases**.
-2. Download the latest **Windows Installer** (`MGMU-Result-Monitor-Pro-Setup-v2.0.0.exe`) or the **Portable EXE** (`MGMU Result Monitor Pro Portable.exe`).
-3. Run the installer (no administrator privileges required) and open **MGMU Result Monitor Pro**.
-4. Enter your own MGMU ERP username and password on the welcome screen, optionally configure Telegram notifications in **Settings**, and click **Start Monitoring**.
+To use the application, clone or download this repository and follow the Developer Setup (Run from Source) instructions below.
 
+A standalone Windows installer and portable EXE are planned for a future release.
 ---
 
 ## Privacy, Security & Responsible Use
@@ -92,8 +90,8 @@ No Python or technical setup required:
 
 ### Steps
 ```bash
-git clone https://github.com/<your-username>/mgmu-result-monitor-pro.git
-cd mgmu-result-monitor-pro/mgmu_pro
+git clone https://github.com/FaizOnGit/MGMU-Result-Monitor-Pro.git
+cd MGMU-Result-Monitor-Pro/mgmu_pro
 pip install -r requirements.txt
 python app.py
 ```
