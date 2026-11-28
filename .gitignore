@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# PyInstaller / Build / Release artifacts
+build/
+dist/
+release/
+*.spec
+*.exe
+*.msi
+*.zip
+*.7z
+
+# Sensitive & local user data (never commit)
+.env
+.env.*
+*.log
+data/
+config.json
+known_results*.txt
+cookies*
+session*
+chrome_profile*/
+.wdm/
+*.key
+*.pem
+*.bak
+*.tmp
+*.orig
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
